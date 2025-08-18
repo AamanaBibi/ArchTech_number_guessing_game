@@ -1,1 +1,81 @@
-# ArchTech_number_guessing_game
+Number Guessing Game 
+Project Description
+A C++ implementation of a classic number guessing game where players try to guess a randomly generated number within a specified range. The game features customizable difficulty settings, attempt tracking, and best score recording.
+
+Features
+Custom Range Selection: Players can set their own minimum and maximum values
+
+Adjustable Difficulty: Configurable maximum number of guesses
+
+Score Tracking: Records and displays the player's best score across sessions
+
+Input Validation: Handles invalid inputs gracefully
+
+Player Feedback: Provides "too high/too low" hints and remaining attempts count
+
+Requirements
+C++ compiler (g++ recommended)
+
+Standard Library support
+
+Installation
+Clone the repository:
+
+bash
+git clone https://github.com/yourusername/number-guessing-game.git
+Navigate to the project directory:
+
+bash
+cd number-guessing-game
+Compilation
+Compile the program using g++:
+
+bash
+g++ number_guess.cpp -o number_guess
+Usage
+Run the compiled executable:
+
+bash
+./number_guess
+Follow the on-screen prompts to:
+
+Set your number range
+
+Choose maximum allowed guesses
+
+Make your guesses
+
+View your results
+
+Game Rules
+The computer generates a random number within your specified range
+
+You have a limited number of attempts to guess the number
+
+After each guess, you'll receive feedback if your guess was too high or too low
+
+The game tracks your best (lowest) number of guesses across sessions
+
+Code Structure
+Random Number Generation: Uses srand() with time seed for randomization
+
+Input Handling: Robust validation with cin.fail() checks
+
+Game Loop: Main while-loop manages game rounds
+
+Score Tracking: INT_MAX used as initial best score sentinel value
+
+Contributing
+Contributions are welcome! Please:
+
+Fork the repository
+
+Create your feature branch
+
+Commit your changes
+
+Push to the branch
+
+Open a pull request
+
+
